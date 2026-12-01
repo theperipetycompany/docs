@@ -1,18 +1,18 @@
 ---
 layout: default
-title: End User License Agreement (EULA) — Change Guard for Jira Cloud
+title: End User License Agreement (EULA) — AuditBinder for Jira
 permalink: /change-guard/eula
 ---
 
 # End User License Agreement (EULA) & Terms of Service
 
-**Effective Date:** November 24, 2026  
+**Effective Date:** December 1, 2026  
 **Vendor:** The Peripety Company, LLC (a Maine limited liability company)  
-**Product:** Change Guard for Jira Cloud ("the App")  
+**Product:** AuditBinder: SOC 2 & DORA Change Evidence for Jira ("the App")  
 **Support Portal:** [The Peripety Company Support Portal](https://theperipetycompany.atlassian.net/servicedesk/customer/portals)  
 **Contact:** [support@theperipetycompany.com](mailto:support@theperipetycompany.com)
 
-By installing, accessing, or using **Change Guard for Jira Cloud**, you ("Customer") agree to be bound by this End User License Agreement ("Agreement") with **The Peripety Company, LLC** ("Vendor").
+By installing, accessing, or using **AuditBinder: SOC 2 & DORA Change Evidence for Jira**, you ("Customer") agree to be bound by this End User License Agreement ("Agreement") with **The Peripety Company, LLC** ("Vendor").
 
 ---
 
@@ -22,8 +22,8 @@ Subject to your compliance with this Agreement and timely payment of applicable 
 - **Paid Tiers:** Tiered per-user subscription billing above 10 users, billed and managed exclusively by Atlassian under the Atlassian Marketplace Terms of Use.
 - **Evaluation Trials:** Evaluation licenses are governed by the Atlassian Marketplace evaluation period terms.
 
-## 2. Strictly Read-Only Operation & Audit Disclaimer
-The App is a **100% Pure Forge** (**Runs on Atlassian**) strictly read-only change-management control validation and Evidence Binder tool. It does not modify, delete, or mutate Jira Cloud work items, workflows, approvals, or project settings, and transmits **zero** customer data outside Atlassian Cloud. The App assists Customer in compiling and validating audit evidence for frameworks such as SOC 2, ISO 27001, and DORA, but does not constitute legal, regulatory, or CPA attestation advice. Customer and its independent auditors remain solely responsible for configuring appropriate audit profiles, reviewing exceptions, and making final compliance determinations.
+## 2. Strictly Read-Only Operation, v1 Scope & Audit Disclaimer
+The App is a **100% Pure Forge** (**Runs on Atlassian**) strictly read-only change-management control validation and Evidence Binder tool. It does not modify, delete, or mutate Jira Cloud work items, workflows, approvals, or project settings, stores **zero personal data** at rest (pseudonymizing actors with irreversible per-run keyed HMAC-SHA256 digests), and transmits **zero** customer data outside Atlassian Cloud. Version 1 is designed for **10–500 seat teams** and scoped to **up to 300 work items per audit run**. The App assists Customer in compiling and validating audit evidence for frameworks such as SOC 2, ISO 27001, and DORA, but does not constitute legal, regulatory, or CPA attestation advice. Customer and its independent auditors remain solely responsible for configuring appropriate audit profiles, reviewing exceptions, and making final compliance determinations.
 
 ## 3. Intellectual Property
 The Peripety Company, LLC retains all right, title, and interest in and to the App, including all software, documentation, and trademarks. Customer retains all right, title, and interest in and to Customer's Jira Cloud data and generated Evidence Binders.
@@ -32,7 +32,7 @@ The Peripety Company, LLC retains all right, title, and interest in and to the A
 Customer shall not: (a) reverse engineer, decompile, or disassemble the App except to the extent permitted by applicable law; (b) sublicense, resell, rent, or distribute the App to third parties; or (c) circumvent Atlassian Marketplace licensing controls.
 
 ## 5. Privacy & Security
-Data handling, tenant isolation, 365-day Forge SQL retention, cryptographic integrity, and zero-egress security controls are governed by our [Security, Privacy & Data Residency Policy](https://docs.theperipetycompany.com/change-guard/privacy), which is incorporated by reference into this Agreement.
+Data handling, tenant isolation, zero personal data storage (per-run keyed HMAC-SHA256 actor hashing), 365-day Forge SQL retention, cryptographic integrity, and zero-egress security controls are governed by our [Security, Privacy & Data Residency Policy](https://docs.theperipetycompany.com/auditbinder/privacy), which is incorporated by reference into this Agreement.
 
 ## 6. Support
 Standard support is provided via [The Peripety Company Support Portal](https://theperipetycompany.atlassian.net/servicedesk/customer/portals) or email at [support@theperipetycompany.com](mailto:support@theperipetycompany.com) with a target initial response time of 1 business day.
@@ -49,5 +49,7 @@ This Agreement remains in effect until your Marketplace subscription expires or 
 ## 10. Governing Law & Jurisdiction
 This Agreement shall be governed by and construed in accordance with the laws of the **State of Maine, United States of America**, without regard to its conflict-of-laws principles. Any dispute arising out of or relating to this Agreement shall be subject to the exclusive jurisdiction of the state and federal courts located in the **State of Maine, USA**.
 
-## 11. Contact
+## 11. Contact & Non-Affiliation
 Questions regarding this Agreement may be directed to **The Peripety Company, LLC** at [support@theperipetycompany.com](mailto:support@theperipetycompany.com).
+
+*AuditBinder is an independent application by The Peripety Company, LLC and is not affiliated with, endorsed by, or sponsored by Atlassian Pty Ltd. Jira and Atlassian are trademarks of Atlassian Pty Ltd.*

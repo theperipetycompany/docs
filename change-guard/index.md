@@ -1,15 +1,19 @@
 ---
 layout: default
-title: Change Guard for Jira Cloud — Documentation
+title: AuditBinder: SOC 2 & DORA Change Evidence for Jira — Documentation
 permalink: /change-guard/
 ---
 
-# Change Guard for Jira Cloud
+# AuditBinder: SOC 2 & DORA Change Evidence for Jira
 
-Documentation and legal policies for **Change Guard for Jira Cloud** by **The Peripety Company, LLC** (100% Pure Forge · Runs on Atlassian · Strictly Read-Only).
+Documentation and legal policies for **AuditBinder: SOC 2 & DORA Change Evidence for Jira** by **The Peripety Company, LLC** (100% Pure Forge · Runs on Atlassian · Strictly Read-Only · Zero Personal Data Stored · v1 Scope: 10–500 seat teams, up to 300 work items per audit run).
 
-- [Sample SOC 2 / ISO 27001 Evidence Binder & Walkthrough](/change-guard/sample-binder/)
-- [Security, Privacy & Data Residency Policy](/change-guard/privacy)
-- [End User License Agreement (EULA) & Terms of Service](/change-guard/eula)
+- [Sample SOC 2 / ISO 27001 Evidence Binder & Walkthrough](/auditbinder/sample-binder/)
+- [Security, Privacy & Data Residency Policy](/auditbinder/privacy)
+- [End User License Agreement (EULA) & Terms of Service](/auditbinder/eula)
 - **Support Portal:** [The Peripety Company Support Portal](https://theperipetycompany.atlassian.net/servicedesk/customer/portals)
 - **Support Email:** [support@theperipetycompany.com](mailto:support@theperipetycompany.com)
+
+---
+
+*AuditBinder is an independent application by The Peripety Company, LLC and is not affiliated with, endorsed by, or sponsored by Atlassian Pty Ltd. Jira and Atlassian are trademarks of Atlassian Pty Ltd.*
